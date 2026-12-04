@@ -90,3 +90,4 @@
 [ANCIENT] Athenian graphê paranomôn challenge procedure
 [ANCIENT] Spartan ephors’ oversight of citizens’ conduct
 [ANCIENT] Roman Twelve Tables laws on theft
+[ANCIENT] Roman manumission rules affecting legal status
