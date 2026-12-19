@@ -105,3 +105,4 @@
 [ANCIENT] Byzantine military courts for desertion and mutiny
 [ANCIENT] Nabataean law inscriptions and caravan disputes
 [MEDIEVAL] Visigothic Breviary integrating Roman legal tradition
+[MEDIEVAL] Frankish salic law inheritance and wergild
