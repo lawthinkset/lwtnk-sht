@@ -107,3 +107,4 @@
 [MEDIEVAL] Visigothic Breviary integrating Roman legal tradition
 [MEDIEVAL] Frankish salic law inheritance and wergild
 [MEDIEVAL] Anglo-Saxon dooms about oath-helpers and proof
+[MEDIEVAL] Trial by ordeal in medieval English practice
