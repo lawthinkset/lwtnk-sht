@@ -110,3 +110,4 @@
 [MEDIEVAL] Trial by ordeal in medieval English practice
 [MEDIEVAL] Norse outlawry declarations and three-syllable ban
 [MEDIEVAL] Icelandic Alþingi legal procedures and lögsögu
+[MEDIEVAL] Irish Brehon law mentorship and honor-price
