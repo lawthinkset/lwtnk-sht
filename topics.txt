@@ -1,4 +1,3 @@
-[MEDIEVAL] Brehon court judgments based on kinship groups
 [MEDIEVAL] Islamic qadis adjudicating disputes with written charters
 [MEDIEVAL] Sharia penalties and hudud classifications in courts
 [MEDIEVAL] Abbasid legal scholarship shaping judicial reasoning
