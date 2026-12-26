@@ -112,3 +112,4 @@
 [MEDIEVAL] Icelandic Alþingi legal procedures and lögsögu
 [MEDIEVAL] Irish Brehon law mentorship and honor-price
 [MEDIEVAL] Brehon court judgments based on kinship groups
+[MEDIEVAL] Islamic qadis adjudicating disputes with written charters
