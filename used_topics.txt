@@ -113,3 +113,4 @@
 [MEDIEVAL] Irish Brehon law mentorship and honor-price
 [MEDIEVAL] Brehon court judgments based on kinship groups
 [MEDIEVAL] Islamic qadis adjudicating disputes with written charters
+[MEDIEVAL] Sharia penalties and hudud classifications in courts
