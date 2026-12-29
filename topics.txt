@@ -1,4 +1,3 @@
-[MEDIEVAL] Abbasid legal scholarship shaping judicial reasoning
 [MEDIEVAL] Fatimid inheritance rules and dowry enforcement
 [MEDIEVAL] Seljuk trade law for caravan and market order
 [MEDIEVAL] Mongol yasa influence on local legal customs
@@ -17,3 +16,53 @@
 [MEDIEVAL] Inca judicial oaths and record-keeping quipus
 [ANCIENT] Code of Ur-Nammu Earliest Known Law Code
 [ANCIENT] Code of Lipit-Ishtar Mesopotamian Legal Reform
+[ANCIENT] Sumerian Uruk law tablets and ordeals
+[ANCIENT] Babylonian royal decree enforcement through witnesses
+[ANCIENT] Athenian graphe paranomon civic indictment practice
+[ANCIENT] Roman Twelve Tables property and inheritance rules
+[ANCIENT] Roman praetorian edicts shaping civil procedure
+[ANCIENT] Roman leges de imperio magistrate authority trials
+[ANCIENT] Spartan ephors supervising criminal prosecutions
+[ANCIENT] Egyptian ma’at and state compensation claims
+[ANCIENT] Ptolemaic Egypt priestly courts and appeals
+[ANCIENT] Neo-Assyrian law texts and fortress penalties
+[ANCIENT] Hellenistic Greek arbitration in commercial disputes
+[ANCIENT] Chinese Zhou ritual law and social order
+[ANCIENT] Qin dynasty legalism and corporal punishment statutes
+[ANCIENT] Han dynasty penal codes and commutation rules
+[ANCIENT] Mauryan Arthashastra state policing and taxes
+[ANCIENT] Gupta era dharmashastra criminal sentencing norms
+[ANCIENT] Vedic Sabha court dispute resolution rituals
+[ANCIENT] Mauryan judge appointment and inspection duties
+[ANCIENT] Aksumite Ethiopian trade law and port adjudication
+[ANCIENT] Minoan sanctuary law and debt mortgaging
+[ANCIENT] Shang dynasty divination and legal decisions
+[MEDIEVAL] Byzantine Justinian codification and imperial rescripts
+[MEDIEVAL] Byzantine homicide law and proof requirements
+[MEDIEVAL] Byzantine university of law schools and jurists
+[MEDIEVAL] Anglo-Saxon wergild compensation for injuries
+[MEDIEVAL] Anglo-Saxon oath-helpers in small claims
+[MEDIEVAL] Norse thing courts and witness compurgation
+[MEDIEVAL] Icelandic Grágás outlaw banishment procedures
+[MEDIEVAL] Frankish Salic law theft and inheritance penalties
+[MEDIEVAL] Carolingian capitularies standardizing local courts
+[MEDIEVAL] Gaelic brehon law fosterage and liability
+[MEDIEVAL] Irish tanistry succession election rules
+[MEDIEVAL] Visigothic law courts and ordination of judges
+[MEDIEVAL] Islamic caliphate qadi procedure and evidence rules
+[MEDIEVAL] Islamic dhimma contracts and protected communities
+[MEDIEVAL] Abbasid doctrine of hudud and evidentiary thresholds
+[MEDIEVAL] Andalusian legal institutes and appellate reviews
+[MEDIEVAL] Crusader-era Mediterranean maritime adjudication practices
+[MEDIEVAL] Holy Roman Empire feuds and Gericht court reform
+[MEDIEVAL] Mongol Empire law yassa and tribute enforcement
+[MEDIEVAL] Mamluk sultanate market regulation and policing
+[MEDIEVAL] Spanish Siete Partidas and royal judicial authority
+[MEDIEVAL] Castilian criminal procedure and written indictments
+[MEDIEVAL] Mesoamerican codices and ritualized dispute settlement
+[MEDIEVAL] Aztec calpulli courts and inheritance oversight
+[MEDIEVAL] Inca quipus and legal recordkeeping administration
+[MEDIEVAL] West African Mali clan courts and debt arbitration
+[MEDIEVAL] Songhai trade law in Timbuktu merchant courts
+[MEDIEVAL] Kilwa sultanate maritime contracts and penalties
+[MEDIEVAL] Ethiopian Fetha Nagast legal compilation use
