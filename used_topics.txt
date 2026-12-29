@@ -115,3 +115,4 @@
 [MEDIEVAL] Islamic qadis adjudicating disputes with written charters
 [MEDIEVAL] Sharia penalties and hudud classifications in courts
 [MEDIEVAL] Abbasid legal scholarship shaping judicial reasoning
+[MEDIEVAL] Fatimid inheritance rules and dowry enforcement
