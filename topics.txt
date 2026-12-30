@@ -1,4 +1,3 @@
-[MEDIEVAL] Seljuk trade law for caravan and market order
 [MEDIEVAL] Mongol yasa influence on local legal customs
 [MEDIEVAL] Byzantine Iconoclast trials and property confiscations
 [MEDIEVAL] Spanish reconquista fueros regulating town liberties
