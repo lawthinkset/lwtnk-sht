@@ -118,3 +118,4 @@
 [MEDIEVAL] Fatimid inheritance rules and dowry enforcement
 [MEDIEVAL] Seljuk trade law for caravan and market order
 [MEDIEVAL] Mongol yasa influence on local legal customs
+[MEDIEVAL] Byzantine Iconoclast trials and property confiscations
